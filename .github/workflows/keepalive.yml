@@ -12,4 +12,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install playwright && playwright install --with-deps chromium
-      - run: python keepalive.pycd 
+      - run: python keepalive.py
