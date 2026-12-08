@@ -1,0 +1,8 @@
+[server]
+enableStaticServing = true
+
+[theme]
+base = "light"
+font = "Manjari:https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&display=swap"
+headingFont = "Manjari:https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&display=swap"
+codeFont = "'Space Mono':https://fonts.googleapis.com/css2?family=Space+Mono&display=swap"
