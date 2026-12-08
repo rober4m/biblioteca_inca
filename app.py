@@ -10,7 +10,7 @@ root = Path(__file__).resolve().parent
 logo = root /'src'/'img'/'biblioteca_inca_logo.jpg'
 # Main 
 st.image(logo, width=700)
-st.header("[Biblioteca Inca](https://achigy.github.io/biblioteca-inca/)")
+st.header("Biblioteca Inca")
 st.markdown('Catálogo en línea · busca por autor or título 📚')
 
 
